@@ -20,9 +20,9 @@ In Discord, open **Settings → Revenge → Themes**.
 
 If an older Reze entry is already installed, remove it first. This is a new repository and therefore a new raw URL, which avoids reusing the previous theme URL's cache entry.
 
-## Themes+ support
+## Themes+ note
 
-This theme includes the Themes+ version 0 extension for recolored icons, custom icon overlays, and a violet message mention line. Install the Themes+ plugin separately from its official link: https://revenge.nexpid.xyz/themes-plus/ . The extension does not add text shadows or character glow; it recolors icon layers and other supported hard-coded UI assets.
+Themes+ is not required by this theme and is not included. Its icon recoloring and overlay features are separate from text glow; the current plugin listing reports its iconpack handling as broken on newer React Native components.
 
 ## Palette coverage
 
