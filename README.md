@@ -1,37 +1,29 @@
-# Reze — Violet Afterglow (Discord Android / Revenge)
+# Pixel_City — Revenge Theme
 
-A Vendetta/Bunny `spec: 2` JSON theme for the Legacy Themes importer in Revenge Classic.
-
-## Target build
-
-- Revenge: `0980cfc-main`
-- Discord Android: `356.11 (356011)`
-- Target base: Dark / Ash (first color in two-value theme palettes)
+A phone-first, midnight-blue voxel city theme for Revenge.
 
 ## Install
 
-In Discord, open **Settings → Revenge → Themes**.
+1. In Revenge, open the plugin/repository manager.
+2. Add this repository index URL:
 
-1. Open the Legacy Themes importer (install/manage it from **Manage theme plugins** if needed).
-2. Add this raw theme URL:
-   `https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/reze.json`
-3. Select **Reze — Violet Afterglow** in the Colors picker.
-4. Set the background option to **From theme**, then reload Discord.
+   `https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/index.json`
 
-If an older Reze entry is already installed, remove it first. This is a new repository and therefore a new raw URL, which avoids reusing the previous theme URL's cache entry.
+3. Refresh the repository list and install **Pixel_City**.
+4. Reload Discord if prompted.
+5. In Revenge's Themes settings, select **Midnight Circuit** under Colors and **Pixel City Grid** under Fonts.
 
-## Themes+ note
+## Included
 
-Themes+ is not required by this theme and is not included. Its icon recoloring and overlay features are separate from text glow; the current plugin listing reports its iconpack handling as broken on newer React Native components.
+- A 9:20 portrait city background, 429 × 951 pixels.
+- A 30-frame looping GIF (2.7 seconds per loop).
+- A bundled pixel-style TTF font pack.
+- Deep navy surfaces, ice-blue text, cyan interactions, and electric-blue accents.
 
-## Palette coverage
+## Compatibility notes
 
-The JSON preserves the original Reze background URL and includes older semantic aliases plus newer Discord Android token families: text and icon roles, interactive text/icon roles, channel labels, mobile controls, cards, reactions, embeds, borders, and raw palette values.
+The native Revenge Themes API documents background images, but does not explicitly guarantee animated GIF playback on every build. The GIF is included; confirm animation on your device.
 
-The first palette value targets Dark/Ash; the second value is a lighter fallback. Message-body text remains near-white for readability, while headings, channel labels, interactive controls, links, and icons receive violet, lavender, and pink accents.
+The public Themes API does not document a message text-shadow/glow setting, so this release does not claim message glow. The font pack and color theme are separate selectors.
 
-## Limitations and verification
-
-This is a color/background theme, not a UI plugin. It cannot create animated text glow, pulsing text, or tap-spark effects. Those require separate UI patching.
-
-The JSON has been structurally validated, but it has not been live-tested on a device running Discord 356.11. Discord/Revenge ignore unknown tokens, so on-device verification is still necessary. A screenshot after installation is the final test for which specific UI surfaces are recolored.
+Repository package: `dev.rakuu27.pixel-city@1.0.0.zip`.
