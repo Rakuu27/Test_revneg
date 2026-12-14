@@ -1,29 +1,27 @@
-# Pixel_City — Revenge Theme
+# Pixel_City — Midnight Circuit
 
-A phone-first, midnight-blue voxel city theme for Revenge.
+This version matches the legacy/Vendetta-compatible installer shown in the current Revenge UI.
 
-## Install
+## Install directly as a theme
 
-1. In Revenge, open the plugin/repository manager.
-2. Add this repository index URL:
+In Settings → Revenge → Themes → + / Install a theme, paste:
 
-   `https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/index.json`
+https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/Pixel_City.json
 
-3. Refresh the repository list and install **Pixel_City**.
-4. Reload Discord if prompted.
-5. In Revenge's Themes settings, select **Midnight Circuit** under Colors and **Pixel City Grid** under Fonts.
+The theme is a valid legacy theme JSON (spec: 2), not a plugin repository index.
 
-## Included
+## Or install from the Plugins screen
 
-- A 9:20 portrait city background, 429 × 951 pixels.
-- A 30-frame looping GIF (2.7 seconds per loop).
-- A bundled pixel-style TTF font pack.
-- Deep navy surfaces, ice-blue text, cyan interactions, and electric-blue accents.
+In Settings → Revenge → Plugins → + / Install a plugin, paste this raw folder URL (keep the trailing slash):
 
-## Compatibility notes
+https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/Pixel_City-Installer/
 
-The native Revenge Themes API documents background images, but does not explicitly guarantee animated GIF playback on every build. The GIF is included; confirm animation on your device.
+That folder contains the Vendetta-compatible manifest.json and index.js. Enable the installer plugin; it adds Pixel_City to the Themes list. Then open Themes and select Pixel_City — Midnight Circuit.
 
-The public Themes API does not document a message text-shadow/glow setting, so this release does not claim message glow. The font pack and color theme are separate selectors.
+## Artwork
 
-Repository package: `dev.rakuu27.pixel-city@1.0.0.zip`.
+pixel-city-phone.gif is a 429 × 951 portrait GIF with 30 frames at 90 ms per frame (2.7-second loop), sized for a tall Android display.
+
+## Compatibility
+
+This install path is the legacy theme/plugin system shown in your screenshots. It supports theme JSON spec 2/3 and Vendetta-compatible plugin manifests. It does not install the newer native Revenge Themes API font-pack format. This build includes the blue color palette and animated-background GIF, but does not claim to register a native font pack or add message text glow.

@@ -1,0 +1,14 @@
+{
+  "name": "Pixel_City Theme Installer",
+  "description": "Adds the Pixel_City Midnight Circuit theme to the Revenge Themes picker.",
+  "authors": [
+    {
+      "name": "Raku"
+    }
+  ],
+  "main": "index.js",
+  "hash": "ddb7d5a1ad8dfbd3c60eefda72a77ee9c575c1964348fca5c5cb7666ddac319d",
+  "vendetta": {
+    "icon": "ic_badge_staff"
+  }
+}
