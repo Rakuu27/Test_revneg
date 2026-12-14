@@ -1,37 +1,42 @@
 # Pixel_City — Midnight Circuit
 
-A phone-first Minecraft-inspired city theme for the current Revenge UI.
+A bright, phone-first neon voxel city theme for the Revenge Android UI.
 
-## Install directly as a theme (recommended)
+## 1. Install the theme
 
-In Discord, open **Settings → Revenge → Themes** and tap **+**. In the **Install a theme** dialog, paste this complete URL:
+Open **Settings → Revenge → Themes**, tap **+**, and paste the complete URL into **Install a theme**:
 
 `https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/Pixel_City.json`
 
-This is a valid legacy/Vendetta theme JSON with `spec: 2`. Do not paste the repository's old `index.json` URL.
+Select **Pixel_City — Midnight Circuit**. The theme now uses a much brighter cyan/violet palette for headings, channel names, and brand text, with the background at full brightness.
 
-## Optional: install through the Plugins screen
+## 2. Install the text glow plugin
 
-In **Settings → Revenge → Plugins**, tap **+**. In the **Install a plugin** dialog, paste this base folder URL, including the final slash:
+Open **Settings → Revenge → Plugins**, tap **+**, and paste this folder URL, including the trailing slash:
 
 `https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/Pixel_City-Installer/`
 
-The current plugin loader appends `manifest.json` to the base URL, then fetches the `index.js` specified in that manifest. The installer plugin then installs the theme JSON above. The plugin URL is a folder URL, not a manifest URL and not an `index.json` repository.
+Enable **Pixel_City Glow**. It adds a restrained cyan text shadow to React Native text and selects the Pixel_City theme. It preserves existing text colors and weights. Some message rows are rendered by Discord's native message renderer and may not receive the effect on every build.
 
-## Included
+## 3. Install the custom Pixelify Sans font
 
-- **Midnight Circuit**: midnight navy backgrounds, ice-blue text, cyan links and interactive accents.
-- **Phone background**: 128 × 284 portrait pixel-art GIF, 30 frames at 90 ms (2.7-second loop), 5,779 bytes.
-- **Android chat background**: set by the theme JSON using the raw GIF URL.
+The theme JSON also embeds a `fonts` map for Pixelify Sans. If your build has **Extract fonts from theme** in the Fonts page, use that.
+
+Otherwise, use the Legacy Themes font importer (available through the Themes plugin manager) and import:
+
+`https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/Pixel_City-Font.json`
+
+Then choose **Pixel_City — Pixelify Sans** in the Fonts picker. Pixelify Sans is by Stefie Justprince and is licensed under the SIL Open Font License 1.1. [Font source and license](https://github.com/google/fonts/tree/main/ofl/pixelifysans).
+
+## Wallpaper details
+
+- REDMAGIC 9S Pro display: **1116 × 2480**, 20:9.
+- Master preview: 1116 × 2480.
+- Animated wallpaper: **480 × 1067**, 24 frames at 100 ms each (2.4-second loop).
+- The animation gently pulses cyan and violet lights; it does not flash or move the whole city.
 
 ## Compatibility notes
 
-This repository now targets the direct legacy/Vendetta-compatible installer shown in the current Revenge UI. It does not use the newer native Revenge Themes API plugin repository index.
+This repository is intentionally using the legacy/Vendetta-compatible formats confirmed in the current install screen: theme JSON `spec: 2`, plugin manifest plus `index.js`, and font-pack JSON `spec: 1`. It does not use the modern plugin repository `index.json` format.
 
-This install path supports theme colors and a background image. It does not register a native Revenge API font pack, and the public theme JSON format does not provide text-shadow/glow controls. GIF playback should be checked on the device, since the Android background uses the native image loader.
-
-## Source files
-
-- `Pixel_City.json` — theme JSON, spec 2.
-- `Pixel_City-Installer/manifest.json` and `index.js` — optional URL installer plugin.
-- `pixel-city-phone.gif` — animated portrait wallpaper.
+The text glow plugin can only style React Native text elements. Native-rendered message rows can differ between Discord builds. Username and channel-name colors depend on which Discord semantic color token each component uses, but the theme now sets the primary heading/name tokens to saturated cyan and violet rather than near-white.

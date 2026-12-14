@@ -1,6 +1,6 @@
 {
   "name": "Pixel_City — Midnight Circuit",
-  "description": "A phone-first Minecraft-inspired voxel skyline in electric blue, with a looping portrait city background.",
+  "description": "Bright, phone-first neon voxel city theme with cyan and violet glow, Pixelify Sans typography, and a subtle animated background.",
   "authors": [
     {
       "name": "Raku"
@@ -13,32 +13,32 @@
       "#0879B966"
     ],
     "HEADER_PRIMARY": [
-      "#BDEEFF",
-      "#174A70"
+      "#52DFFF",
+      "#177AA8"
     ],
     "MOBILE_TEXT_HEADING_PRIMARY": [
       "#BDEEFF",
       "#174A70"
     ],
     "HEADER_SECONDARY": [
-      "#8ECBE9",
-      "#326B91"
+      "#BCA5FF",
+      "#6F58B2"
     ],
     "TEXT_NORMAL": [
-      "#E2F5FF",
-      "#173A56"
+      "#D4F2FF",
+      "#174A70"
     ],
     "TEXT_PRIMARY": [
-      "#E2F5FF",
-      "#173A56"
+      "#D4F2FF",
+      "#174A70"
     ],
     "TEXT_DEFAULT": [
-      "#E2F5FF",
-      "#173A56"
+      "#D4F2FF",
+      "#174A70"
     ],
     "TEXT_STRONG": [
-      "#F2FBFF",
-      "#092B46"
+      "#F0FBFF",
+      "#0B3552"
     ],
     "TEXT_MUTED": [
       "#91B9D2",
@@ -57,16 +57,16 @@
       "#6A8CA5"
     ],
     "TEXT_LINK": [
-      "#59CEFF",
+      "#64DDFF",
       "#087DB8"
     ],
     "TEXT_LINK_LOW_SATURATION": [
-      "#59CEFF",
-      "#087DB8"
+      "#8BDFFF",
+      "#246C9B"
     ],
     "TEXT_BRAND": [
-      "#59CEFF",
-      "#087DB8"
+      "#A38DFF",
+      "#6448B8"
     ],
     "TEXT_DANGER": [
       "#FF879B",
@@ -93,36 +93,36 @@
       "#93621C"
     ],
     "INTERACTIVE_NORMAL": [
-      "#78CFFF",
-      "#167EBA"
+      "#69DFFF",
+      "#117DAA"
     ],
     "INTERACTIVE_TEXT_DEFAULT": [
-      "#78CFFF",
-      "#167EBA"
+      "#69DFFF",
+      "#117DAA"
     ],
     "ICON_DEFAULT": [
       "#78CFFF",
       "#167EBA"
     ],
     "INTERACTIVE_HOVER": [
-      "#A8E6FF",
-      "#096B9F"
+      "#B5F1FF",
+      "#0B83B6"
     ],
     "INTERACTIVE_TEXT_HOVER": [
-      "#A8E6FF",
-      "#096B9F"
+      "#B5F1FF",
+      "#0B83B6"
     ],
     "INTERACTIVE_ICON_HOVER": [
       "#A8E6FF",
       "#096B9F"
     ],
     "INTERACTIVE_ACTIVE": [
-      "#D9F5FF",
-      "#064F7C"
+      "#E6FAFF",
+      "#064C79"
     ],
     "INTERACTIVE_TEXT_ACTIVE": [
-      "#D9F5FF",
-      "#064F7C"
+      "#E6FAFF",
+      "#064C79"
     ],
     "INTERACTIVE_ICON_ACTIVE": [
       "#D9F5FF",
@@ -137,8 +137,8 @@
       "#82A4B8"
     ],
     "ICON_PRIMARY": [
-      "#C8EEFF",
-      "#174A70"
+      "#A9EDFF",
+      "#1D648B"
     ],
     "ICON_SECONDARY": [
       "#93C4DE",
@@ -149,16 +149,16 @@
       "#6D91A8"
     ],
     "CHANNELS_DEFAULT": [
-      "#A9DFFF",
-      "#24658E"
+      "#6BDFFF",
+      "#087DB8"
     ],
     "CHANNEL_ICON": [
-      "#A9DFFF",
-      "#24658E"
+      "#92E8FF",
+      "#246F99"
     ],
     "REDESIGN_CHANNEL_NAME_TEXT": [
-      "#A9DFFF",
-      "#24658E"
+      "#75DFFF",
+      "#17688F"
     ],
     "CHANNEL_TEXT_AREA_PLACEHOLDER": [
       "#83A9C2",
@@ -177,8 +177,8 @@
       "#68869A"
     ],
     "REDESIGN_CHANNEL_NAME_SELECTED_TEXT": [
-      "#D9F3FF",
-      "#174A70"
+      "#D8F7FF",
+      "#0F496B"
     ],
     "MENTION_FOREGROUND": [
       "#7AD6FF",
@@ -739,7 +739,22 @@
   "background": {
     "url": "https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/pixel-city-phone.gif",
     "blur": 0,
-    "alpha": 0.82,
+    "alpha": 1,
     "color": "#030817"
+  },
+  "fonts": {
+    "ggsans-Normal": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggsans-NormalItalic": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggsans-MediumItalic": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggsans-SemiboldItalic": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggsans-BoldItalic": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggsans-ExtraBoldItalic": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggmono-Normal": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "ggmono-Bold": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf",
+    "SourceCodePro-Semibold": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/PixelifySans%5Bwght%5D.ttf"
   }
 }

@@ -1,0 +1,49 @@
+name: Build Pixel_City animated phone wallpaper
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".build/pixel-city/**"
+      - ".github/workflows/build-pixel-city-wallpaper.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Assemble the source image and build the 24-frame GIF
+        run: |
+          set -euo pipefail
+          mkdir -p .build/pixel-city
+          cat .build/pixel-city/part-*.txt | base64 --decode > .build/pixel-city/source.jpg
+          python -m pip install --disable-pip-version-check pillow
+          python .github/scripts/build-pixel-city-wallpaper.py
+          file pixel-city-phone.gif
+          python - <<'PY'
+          from PIL import Image
+          im = Image.open("pixel-city-phone.gif")
+          assert im.size == (480, 1067), im.size
+          assert im.n_frames == 24, im.n_frames
+          print("Verified: 480x1067, 24 frames")
+          PY
+
+      - name: Publish animated background
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          rm -rf .build
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pixel-city-phone.gif .build
+          git commit -m "Build high-resolution 24-frame Pixel_City wallpaper"
+          git push origin HEAD:main

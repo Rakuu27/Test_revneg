@@ -1,14 +1,14 @@
 {
-  "name": "Pixel_City Theme Installer",
-  "description": "Adds the Pixel_City Midnight Circuit theme to the Revenge Themes picker.",
+  "name": "Pixel_City Glow",
+  "description": "Selects Midnight Circuit and adds a soft cyan neon halo to Discord native text.",
   "authors": [
     {
       "name": "Raku"
     }
   ],
   "main": "index.js",
-  "hash": "ddb7d5a1ad8dfbd3c60eefda72a77ee9c575c1964348fca5c5cb7666ddac319d",
+  "hash": "7e47e7c186484c38de9a203751d85b5676344d6c194dd74833697500415cf564",
   "vendetta": {
-    "icon": "ic_badge_staff"
+    "icon": "ic_theme_24px"
   }
 }
