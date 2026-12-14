@@ -1,27 +1,37 @@
 # Pixel_City — Midnight Circuit
 
-This version matches the legacy/Vendetta-compatible installer shown in the current Revenge UI.
+A phone-first Minecraft-inspired city theme for the current Revenge UI.
 
-## Install directly as a theme
+## Install directly as a theme (recommended)
 
-In Settings → Revenge → Themes → + / Install a theme, paste:
+In Discord, open **Settings → Revenge → Themes** and tap **+**. In the **Install a theme** dialog, paste this complete URL:
 
-https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/Pixel_City.json
+`https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/Pixel_City.json`
 
-The theme is a valid legacy theme JSON (spec: 2), not a plugin repository index.
+This is a valid legacy/Vendetta theme JSON with `spec: 2`. Do not paste the repository's old `index.json` URL.
 
-## Or install from the Plugins screen
+## Optional: install through the Plugins screen
 
-In Settings → Revenge → Plugins → + / Install a plugin, paste this raw folder URL (keep the trailing slash):
+In **Settings → Revenge → Plugins**, tap **+**. In the **Install a plugin** dialog, paste this base folder URL, including the final slash:
 
-https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/Pixel_City-Installer/
+`https://raw.githubusercontent.com/Rakuu27/Test_revneg/main/Pixel_City-Installer/`
 
-That folder contains the Vendetta-compatible manifest.json and index.js. Enable the installer plugin; it adds Pixel_City to the Themes list. Then open Themes and select Pixel_City — Midnight Circuit.
+The current plugin loader appends `manifest.json` to the base URL, then fetches the `index.js` specified in that manifest. The installer plugin then installs the theme JSON above. The plugin URL is a folder URL, not a manifest URL and not an `index.json` repository.
 
-## Artwork
+## Included
 
-pixel-city-phone.gif is a 429 × 951 portrait GIF with 30 frames at 90 ms per frame (2.7-second loop), sized for a tall Android display.
+- **Midnight Circuit**: midnight navy backgrounds, ice-blue text, cyan links and interactive accents.
+- **Phone background**: 128 × 284 portrait pixel-art GIF, 30 frames at 90 ms (2.7-second loop), 5,779 bytes.
+- **Android chat background**: set by the theme JSON using the raw GIF URL.
 
-## Compatibility
+## Compatibility notes
 
-This install path is the legacy theme/plugin system shown in your screenshots. It supports theme JSON spec 2/3 and Vendetta-compatible plugin manifests. It does not install the newer native Revenge Themes API font-pack format. This build includes the blue color palette and animated-background GIF, but does not claim to register a native font pack or add message text glow.
+This repository now targets the direct legacy/Vendetta-compatible installer shown in the current Revenge UI. It does not use the newer native Revenge Themes API plugin repository index.
+
+This install path supports theme colors and a background image. It does not register a native Revenge API font pack, and the public theme JSON format does not provide text-shadow/glow controls. GIF playback should be checked on the device, since the Android background uses the native image loader.
+
+## Source files
+
+- `Pixel_City.json` — theme JSON, spec 2.
+- `Pixel_City-Installer/manifest.json` and `index.js` — optional URL installer plugin.
+- `pixel-city-phone.gif` — animated portrait wallpaper.
